@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenges.WrongBody",
+  "solution_module": "Bridge.Decoded",
+  "theorem_names": ["Bridge.decoded"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": false
+}

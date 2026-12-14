@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.Laws",
+  "solution_module": "Bridge.Laws",
+  "theorem_names": [
+    "Bridge.pointwise",
+    "Bridge.width",
+    "Bridge.model_set",
+    "Bridge.count",
+    "Bridge.normalized_count",
+    "Bridge.zero_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

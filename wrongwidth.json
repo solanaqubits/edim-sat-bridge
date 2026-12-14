@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.WrongWidth",
+  "solution_module": "Bridge.Laws",
+  "theorem_names": [
+    "Bridge.width"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

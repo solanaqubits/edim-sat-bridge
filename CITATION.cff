@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software artifact and the upstream work identified in NOTICE."
+title: "ED-IM SAT bridge: finite model preservation for decoded 3-CNF in Lean"
+authors:
+  - name: "solanaqubits"
+type: software
+version: "0.1.0"
+license: Apache-2.0
+keywords:
+  - "Lean 4"
+  - "SAT"
+  - "model counting"
+  - "formal verification"
