@@ -5,6 +5,10 @@ authors:
   - name: "solanaqubits"
 type: software
 version: "0.1.0"
+doi: "10.5281/zenodo.25201342"
+date-released: "2026-12-14"
+repository-code: "https://github.com/solanaqubits/edim-sat-bridge"
+commit: "d152a4551588d4ecf641ae9272481e0f70eded47"
 license: Apache-2.0
 keywords:
   - "Lean 4"

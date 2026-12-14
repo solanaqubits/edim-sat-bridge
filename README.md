@@ -12,6 +12,15 @@ exact set of finite models. It also preserves the model count after the upstream
 normalization. A [concrete proof](Bridge/Block.lean) gives a normalized count of
 zero for all 380 clauses on 90 variables, without enumerating the assignments.
 
+## Cite this release
+
+solanaqubits (2026). *ED-IM SAT bridge: finite model preservation for decoded 3-CNF in Lean*
+(version 0.1.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25201342](https://doi.org/10.5281/zenodo.25201342)
+
+Use the version DOI above to cite the exact [v0.1.0 release](https://github.com/solanaqubits/edim-sat-bridge/releases/tag/v0.1.0).
+The [project DOI](https://doi.org/10.5281/zenodo.25201341) covers all versions.
+Machine-readable metadata is in [CITATION.cff](CITATION.cff).
+
 ## Reproduce
 
 Use a reviewed source archive, Linux, Python 3.11 or 3.12, Git and Lean via elan.
