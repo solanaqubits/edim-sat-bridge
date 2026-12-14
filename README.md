@@ -21,6 +21,10 @@ Use the version DOI above to cite the exact [v0.1.0 release](https://github.com/
 The [project DOI](https://doi.org/10.5281/zenodo.25201341) covers all versions.
 Machine-readable metadata is in [CITATION.cff](CITATION.cff).
 
+For the timing analysis, cite the [ED-IM preprint](https://doi.org/10.5281/zenodo.25202988).
+It extends the [original report](report/README.md) with subgroup confidence intervals,
+per-input timing differences and a break-even calculation.
+
 ## Reproduce
 
 Use a reviewed source archive, Linux, Python 3.11 or 3.12, Git and Lean via elan.

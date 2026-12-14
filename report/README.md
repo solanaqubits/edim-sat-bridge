@@ -3,6 +3,9 @@
 **A paired measurement of proof-producing SAT on 768 synthetic inputs**
 solanaqubits · ED-IM v0.8 · Research note, December 2026
 
+[Read the extended preprint and download its analysis script](https://doi.org/10.5281/zenodo.25202988).
+It uses the same 768 inputs and adds a sensitivity analysis.
+
 ## Abstract
 
 Can a small structural hint save time when every input still needs a checked answer? On a fixed corpus of 380-clause formulas, our detector selected 303 of 768 inputs. Every selected subformula was unsatisfiable, with a median of just 24 clauses. The hint route saved 10.69 ms across the selected inputs. Examining the 465 remaining inputs added 82.00 ms. At full coverage the hint route cost **71.30 ms more per corpus** (paired 95% bootstrap interval 38.60 to 103.49 ms), a 2.93% increase relative to direct solving.
